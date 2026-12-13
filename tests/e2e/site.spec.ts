@@ -61,14 +61,29 @@ for (const path of routes)
       )
     }
     await page.setViewportSize({ width: 1440, height: 960 })
+    // A viewport change can cancel an in-flight srcset decode. Let the final
+    // candidate settle, then verify completion, intrinsic size AND decoding.
+    await page.evaluate(async () => {
+      for (const image of document.images)
+        if (!image.closest('[hidden],dialog')) image.loading = 'eager'
+      await new Promise<void>((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve())),
+      )
+    })
+    await expect
+      .poll(
+        () =>
+          page.evaluate(() =>
+            [...document.images]
+              .filter((i) => !i.closest('[hidden],dialog') && (!i.complete || !i.naturalWidth))
+              .map((i) => i.currentSrc),
+          ),
+        { timeout: 30000 },
+      )
+      .toEqual([])
     await page.evaluate(async () => {
       await Promise.all(
-        [...document.images]
-          .filter((i) => !i.closest('[hidden],dialog'))
-          .map((i) => {
-            i.loading = 'eager'
-            return i.decode()
-          }),
+        [...document.images].filter((i) => !i.closest('[hidden],dialog')).map((i) => i.decode()),
       )
     })
     const scan = await new AxeBuilder({ page })
