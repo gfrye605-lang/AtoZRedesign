@@ -1,0 +1,41 @@
+[
+  {
+    "route": "/",
+    "lighthouseVersion": "13.8.0",
+    "scores": [
+      90,
+      100,
+      100,
+      100
+    ],
+    "lcpMs": 1976,
+    "cls": 0,
+    "tbtMs": 390.4999999999998
+  },
+  {
+    "route": "/gallery",
+    "lighthouseVersion": "13.8.0",
+    "scores": [
+      90,
+      100,
+      100,
+      100
+    ],
+    "lcpMs": 2188,
+    "cls": 0,
+    "tbtMs": 378.9999999999999
+  },
+  {
+    "route": "/free-consultation",
+    "lighthouseVersion": "13.8.0",
+    "scores": [
+      89,
+      100,
+      100,
+      100
+    ],
+    "lcpMs": 771,
+    "cls": 0,
+    "tbtMs": 447.8502
+  }
+]

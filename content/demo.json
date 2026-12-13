@@ -1,0 +1,19 @@
+{
+  "name": "Sample Visitor",
+  "email": "visitor@example.invalid",
+  "phone": "(480) 555-0100",
+  "spaces": [
+    "Walk-in closet",
+    "Reach-in closet",
+    "Guest room",
+    "Kids room",
+    "Laundry room",
+    "Garage",
+    "Office",
+    "Pantry",
+    "Wall bed",
+    "Mudroom",
+    "Entry",
+    "Other space"
+  ]
+}
