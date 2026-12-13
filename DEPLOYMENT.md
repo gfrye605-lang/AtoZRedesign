@@ -1,6 +1,6 @@
 # Release preparation only
 
-Do not deploy, change DNS, publish previews, merge this branch or enable intake without separate approval. No workflow deploys. The review build has a deliberate release blocker. It can demonstrate a sample request locally only. Reconcile all booking labels, the contact journey and privacy copy with the owner before any public use.
+Do not deploy, change DNS, publish previews, merge this branch or enable intake without separate approval. The [separate Pages workflow](GITHUB_PAGES.md) requires explicit rights and preview authorization before any artifact upload or deployment. It cannot publish production services. The review build has a deliberate release blocker. It can demonstrate a sample request locally only. Reconcile all booking labels, the contact journey and privacy copy with the owner before any public use.
 
 ## Suggested host
 

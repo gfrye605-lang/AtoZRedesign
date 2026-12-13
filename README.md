@@ -1,6 +1,10 @@
 # A to Z Closets
 
-Private reconstruction for design and security review. Eleven pre-rendered pages, searchable product collections, a 100-photo gallery and an isolated consultation simulation. Nothing is deployed. The original website remains separate.
+Website reconstruction for design and security review. Eleven pre-rendered pages, searchable product collections, a 100-photo gallery and an isolated consultation simulation. The original website remains separate.
+
+## GitHub Pages review
+
+The [static preview guide](GITHUB_PAGES.md) covers the repository subdirectory, isolated checks and authorization gates. Public deployment remains blocked. Pushes and pull requests cannot upload or deploy this preview.
 
 ## Run locally
 

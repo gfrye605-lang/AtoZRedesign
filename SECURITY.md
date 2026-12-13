@@ -57,3 +57,9 @@ See [test report](TESTING.md). Regression coverage includes invalid modes after 
 Demo entries expire logically within 60 or 120 seconds, with cleanup every ten seconds or on a new request. No durable retention. For future inquiries, propose erasure 30 days after closure unless a documented contract or legal obligation requires otherwise. Review backup expiry and prove deletion with the provider.
 
 If unexpected delivery, credential exposure or personal data appears, disable intake and egress immediately, restrict access to affected artifacts, revoke credentials and notify the owner privately. Preserve limited redacted evidence, establish scope and timing, contact processors, assess legally required notifications with counsel, purge unauthorized copies and test the fix in isolation before approved restoration. Never include a live secret or customer details in an issue.
+
+## Static Pages boundary
+
+The [Pages build](GITHUB_PAGES.md) is a separate, display-only target. It replaces the consultation page before rendering and excludes all form controls, simulation code and backend resources. It never attempts a fallback. Client CSP includes form-action 'none' and connect-src 'none'. The search field is local. Preview testing binds an ephemeral IPv4 loopback port, restricts browser requests to the exact mount, denies service workers and WebSockets and performs no submissions. The original Node protections remain unchanged.
+
+Noindex cannot prevent public access. Treat uploaded Pages artifacts and published files as public. Release requires content rights, preview authorization and a main revision lock before packaging. Keep the production checklist in force. GitHub Pages must never be used to collect customer data.

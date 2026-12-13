@@ -7,3 +7,8 @@
 - Replaced unknown form delivery with a local, preset-only simulation. Added strict policies, negative tests and hard denial outside loopback simulation.
 - Refined the tablet contrast and phone layout after visual review. Mobile hero transfer fell from about 285 KiB to 53 KiB. Subset Newsreader and limited animation to user-initiated slide changes.
 - The initial CodeQL job needed workflow metadata permission. Limited actions: read to that job. A hosted Chrome image cancellation during rapid resizing exposed a test race. Wait for settled srcset candidates before asserting decode. Corrected a search icon selector collision and reran checks.
+
+## Unreleased · Static design preview
+
+- Added the opt-in Pages build, subdirectory navigation, noindex and an explicit unofficial preview notice. Replaced intake with information only.
+- Added local artifact and browser checks with two mount paths and a gated GitHub Pages workflow. Kept root builds, security workflows and local simulation independent.
