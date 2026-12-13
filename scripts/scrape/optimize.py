@@ -20,5 +20,13 @@ for index, _ in enumerate(json.load(open('content/original.json'))['assets']):
             resized = ImageOps.contain(photo, (width, width)) if max(photo.size) > width else photo
             resized.save(target, quality=84 if not suffix else 78, method=4)
 
-dimensions = {p.stem: Image.open(p).size for p in sorted(dest.glob('*.webp'))}
+dimensions = {p.stem: Image.open(p).size for p in sorted(dest.glob("*.webp")) if p.stem.split("-")[-1] not in ("portrait","medium")}
 Path('content/dimensions.json').write_text(json.dumps(dimensions, indent=2)+'\n')
+# Small-screen crops keep the chandelier and island visible without a desktop payload.
+for i in (1, 5, 13, 137):
+    with Image.open(dest / f'{i}.webp') as im:
+        ImageOps.fit(im,(670,990),centering=(.60,.5)).save(dest/f'{i}-portrait.webp',quality=76)
+for i in (1, 5, 13, 137, 161, 179):
+    with Image.open(dest / f'{i}.webp') as im:
+        im.thumbnail((1024,1152))
+        im.save(dest/f'{i}-medium.webp',quality=76)

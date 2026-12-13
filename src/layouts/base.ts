@@ -2,7 +2,7 @@ import { book, collections, icon, phone, mail } from '../components/ui.ts'
 import { esc } from '../utils/html.ts'
 export type Page = { title: string; description: string; body: string; script?: string }
 export const origin = 'https://www.atozclosets.com'
-const brand = `<a href="/" class="brand" aria-label="A to Z Closets home"><img width="46" height="46" src="/mark.svg" alt=""><span>A <em>to</em> Z<small>Closets</small></span></a>`
+const brand = `<a href="/" class="brand"><img width="46" height="46" src="/mark.svg" alt=""><span>A <em>to</em> Z <small>Closets</small></span></a>`
 const nav = [
   ['/', 'Home'],
   ['/process', 'Our Process'],

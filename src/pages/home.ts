@@ -22,7 +22,7 @@ export const home = {
     'Plan a custom closet, pantry, garage or home office with A to Z Closets, a family-owned design and installation team based in Queen Creek, Arizona.',
   script: 'home',
   body: `<section class="hero" aria-label="Featured installations">
- ${slides.map(([id, title, alt], i) => `<div class="scene" data-title="${title}" ${i ? 'hidden' : ''}>${picture(id, alt, '(max-width: 720px) 850px, 100vw', !i)}</div>`).join('')}
+ ${slides.map(([id, title, alt], i) => `<div class="scene" data-title="${title}" ${i ? 'hidden' : ''}><picture><source media="(max-width: 620px)" srcset="/images/${id}-portrait.webp">${picture(id, alt, '100vw', !i)}</picture></div>`).join('')}
  <div class="wrap stage">
  <div class="pitch"><div class="label">Queen Creek, Arizona</div>
  <h1>Custom closets,<br><em>made for you.</em></h1>
