@@ -33,3 +33,7 @@ Lighthouse 13.8.0, default mobile simulation, headless Chrome, cold loopback nav
 | Consultation | 100 / 89                   | 0.76 s     | 0          | 44 ms      |
 
 All three scored 100 for accessibility, best practices and SEO in both runs. The first local homepage run measured 4.4 s LCP before responsive crops and font work. The later local run measured 1.98 s. Local performance remained below the 95 target with 379–448 ms blocking time. Scores vary with CPU contention. The workflow warns on missed performance, LCP or CLS targets and fails on missed accessibility, best practices or SEO thresholds. Review warnings before release. No field data or INP was collected. TBT does not establish INP. Recheck representative devices under approved hosting before making performance claims.
+
+## Static preview regression suite
+
+[Preview instructions](GITHUB_PAGES.md) cover the separate build. Local checks passed at /AtoZRedesign/ and /sandbox/design-2/ with 11 pages, 631 files and 19 distinct route links per mount. Chromium screenshots were inspected at 375 and 1440 pixels. Two additional unit tests cover base paths, query strings and malformed inputs. These checks do not exercise artifact upload, the live Pages service or any remote form.

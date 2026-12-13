@@ -1,0 +1,86 @@
+name: Static Pages preview
+on:
+  push:
+    branches: [main, preview/github-pages]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      rights_confirmed:
+        description: I confirm publication rights for all included content and assets
+        type: boolean
+        required: true
+        default: false
+      publication_authorized:
+        description: I authorize public publication of this unofficial Pages preview
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      SITE_TARGET: pages
+      PAGES_BASE_PATH: /AtoZRedesign/
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.22.3'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - run: npm audit signatures
+      - run: npm run build
+      - name: Validate all pages, assets and client navigation on loopback
+        run: |
+          test -s dist/index.html
+          npm run check:pages
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
+
+      # Neither pushes nor pull requests can create a publishable artifact.
+      - name: Package only the approved static site
+        id: upload
+        if: >-
+          github.event_name == 'workflow_dispatch' &&
+          github.repository == 'gfrye605-lang/AtoZRedesign' &&
+          github.ref == 'refs/heads/main' &&
+          inputs.rights_confirmed && inputs.publication_authorized &&
+          vars.PAGES_APPROVED_SHA == github.sha
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: ./dist
+          retention-days: 1
+
+  deploy:
+    needs: build
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository == 'gfrye605-lang/AtoZRedesign' &&
+      github.ref == 'refs/heads/main' &&
+      inputs.rights_confirmed && inputs.publication_authorized &&
+      vars.PAGES_APPROVED_SHA == github.sha &&
+      needs.build.outputs.artifact != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    concurrency:
+      group: pages-preview
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the approved preview
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
