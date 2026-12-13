@@ -1,0 +1,502 @@
+[
+  {
+    "id": 10,
+    "name": "Corner pantry with white shelving and a wood counter",
+    "group": "Pantries"
+  },
+  {
+    "id": 11,
+    "name": "Laundry room with tall graphite cabinets",
+    "group": "Laundry"
+  },
+  {
+    "id": 12,
+    "name": "Front-loading laundry pair under gray cabinets",
+    "group": "Laundry"
+  },
+  {
+    "id": 2,
+    "name": "Two-tone library with built-in bookcases",
+    "group": "Offices"
+  },
+  {
+    "id": 13,
+    "name": "Library wall with navy drawers and pale wood shelves",
+    "group": "Offices"
+  },
+  {
+    "id": 14,
+    "name": "Library wall with a rolling ladder",
+    "group": "Offices"
+  },
+  {
+    "id": 15,
+    "name": "White walk-in with drawer island",
+    "group": "Closets"
+  },
+  {
+    "id": 16,
+    "name": "Central drawers and shoe shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 17,
+    "name": "Double-sided closet island",
+    "group": "Closets"
+  },
+  {
+    "id": 131,
+    "name": "Narrow storage alcove",
+    "group": "Other"
+  },
+  {
+    "id": 132,
+    "name": "White linen cabinet with closed doors",
+    "group": "Other"
+  },
+  {
+    "id": 133,
+    "name": "Open linen cabinet with adjustable shelves",
+    "group": "Other"
+  },
+  {
+    "id": 134,
+    "name": "Corner closet with drawers and hanging rails",
+    "group": "Closets"
+  },
+  {
+    "id": 135,
+    "name": "Built-in drawers below wraparound shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 136,
+    "name": "Hanging space with short and long rails",
+    "group": "Closets"
+  },
+  {
+    "id": 137,
+    "name": "White laundry cupboards over three appliances",
+    "group": "Laundry"
+  },
+  {
+    "id": 138,
+    "name": "Stocked corner pantry",
+    "group": "Pantries"
+  },
+  {
+    "id": 139,
+    "name": "Laundry room with wood cabinets",
+    "group": "Laundry"
+  },
+  {
+    "id": 140,
+    "name": "Folding counter beside a window",
+    "group": "Laundry"
+  },
+  {
+    "id": 141,
+    "name": "Laundry sink and upper cabinets",
+    "group": "Laundry"
+  },
+  {
+    "id": 142,
+    "name": "Laundry cabinets in white",
+    "group": "Laundry"
+  },
+  {
+    "id": 143,
+    "name": "Wall shelves over a laundry pair",
+    "group": "Laundry"
+  },
+  {
+    "id": 144,
+    "name": "Slim shelving in a small closet",
+    "group": "Other"
+  },
+  {
+    "id": 145,
+    "name": "Full-height garage doors",
+    "group": "Garages"
+  },
+  {
+    "id": 146,
+    "name": "Garage workbench and upper storage",
+    "group": "Garages"
+  },
+  {
+    "id": 147,
+    "name": "Closed black cabinet wall",
+    "group": "Other"
+  },
+  {
+    "id": 148,
+    "name": "Open black adjustable shelving",
+    "group": "Other"
+  },
+  {
+    "id": 149,
+    "name": "Dark cabinets around a work surface",
+    "group": "Offices"
+  },
+  {
+    "id": 150,
+    "name": "Black shelving and base cabinets",
+    "group": "Offices"
+  },
+  {
+    "id": 151,
+    "name": "White corner shelves above equipment",
+    "group": "Other"
+  },
+  {
+    "id": 152,
+    "name": "Open utility shelves and a low counter",
+    "group": "Other"
+  },
+  {
+    "id": 153,
+    "name": "White walk-in with a central drawer bank",
+    "group": "Closets"
+  },
+  {
+    "id": 154,
+    "name": "Tall shelves flanking a walk-in aisle",
+    "group": "Closets"
+  },
+  {
+    "id": 155,
+    "name": "Wraparound shelves and rails",
+    "group": "Closets"
+  },
+  {
+    "id": 156,
+    "name": "U-shaped white storage",
+    "group": "Closets"
+  },
+  {
+    "id": 157,
+    "name": "Partially fitted closet",
+    "group": "Closets"
+  },
+  {
+    "id": 158,
+    "name": "Sliding door beside dark shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 159,
+    "name": "Wood counter below dark cupboards",
+    "group": "Offices"
+  },
+  {
+    "id": 160,
+    "name": "Compact office with wraparound worktop",
+    "group": "Offices"
+  },
+  {
+    "id": 161,
+    "name": "Two-tone closet with overhead cabinets",
+    "group": "Closets"
+  },
+  {
+    "id": 162,
+    "name": "Drawer bank and open hanging areas",
+    "group": "Closets"
+  },
+  {
+    "id": 163,
+    "name": "Utility shelves around a corner",
+    "group": "Closets"
+  },
+  {
+    "id": 164,
+    "name": "Empty room before installation",
+    "group": "Closets"
+  },
+  {
+    "id": 165,
+    "name": "Wood drawers and dark side shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 166,
+    "name": "Gray corner wardrobe with wood drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 167,
+    "name": "Dark hanging rails and shoe storage",
+    "group": "Closets"
+  },
+  {
+    "id": 168,
+    "name": "Cabinet wall beside a narrow aisle",
+    "group": "Closets"
+  },
+  {
+    "id": 169,
+    "name": "Garage with freestanding island",
+    "group": "Garages"
+  },
+  {
+    "id": 170,
+    "name": "Garage cabinet partition",
+    "group": "Garages"
+  },
+  {
+    "id": 171,
+    "name": "Floor-to-ceiling garage cabinets",
+    "group": "Garages"
+  },
+  {
+    "id": 172,
+    "name": "Pantry with corner shelves and wood countertop",
+    "group": "Pantries"
+  },
+  {
+    "id": 173,
+    "name": "Walk-in closet with contrasting drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 4,
+    "name": "Closet walls before installation",
+    "group": "Closets"
+  },
+  {
+    "id": 5,
+    "name": "Gray cabinets with integrated drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 174,
+    "name": "Hanging rails beside tall gray storage",
+    "group": "Closets"
+  },
+  {
+    "id": 175,
+    "name": "Walk-in wardrobe with island",
+    "group": "Closets"
+  },
+  {
+    "id": 1,
+    "name": "Walk-in wardrobe with island",
+    "group": "Closets"
+  },
+  {
+    "id": 176,
+    "name": "White pantry during installation",
+    "group": "Pantries"
+  },
+  {
+    "id": 177,
+    "name": "Open pantry shelves over wooden drawers",
+    "group": "Pantries"
+  },
+  {
+    "id": 6,
+    "name": "Stocked pantry with wood worktop",
+    "group": "Pantries"
+  },
+  {
+    "id": 178,
+    "name": "Nursery storage beside an armchair",
+    "group": "Other"
+  },
+  {
+    "id": 179,
+    "name": "Entry bench with hooks",
+    "group": "Mudrooms"
+  },
+  {
+    "id": 180,
+    "name": "Mudroom cabinet with open cubbies",
+    "group": "Mudrooms"
+  },
+  {
+    "id": 181,
+    "name": "Dark wood closet with upper shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 182,
+    "name": "Cabinet beside a bedroom window",
+    "group": "Other"
+  },
+  {
+    "id": 183,
+    "name": "Open shelves beside a window",
+    "group": "Other"
+  },
+  {
+    "id": 184,
+    "name": "Paired reach-in storage bays",
+    "group": "Closets"
+  },
+  {
+    "id": 185,
+    "name": "Dark corner closet",
+    "group": "Closets"
+  },
+  {
+    "id": 186,
+    "name": "Walk-in with hanging rails and drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 187,
+    "name": "Wall bed folded into white cabinetry",
+    "group": "Wall beds"
+  },
+  {
+    "id": 188,
+    "name": "Wall bed cabinet surround",
+    "group": "Wall beds"
+  },
+  {
+    "id": 189,
+    "name": "Desk with floating overhead cabinets",
+    "group": "Offices"
+  },
+  {
+    "id": 190,
+    "name": "Office with open center shelves",
+    "group": "Offices"
+  },
+  {
+    "id": 191,
+    "name": "Built-in corner desk",
+    "group": "Offices"
+  },
+  {
+    "id": 192,
+    "name": "Garage wall track and workbench",
+    "group": "Garages"
+  },
+  {
+    "id": 193,
+    "name": "Garage storage with gray doors",
+    "group": "Garages"
+  },
+  {
+    "id": 194,
+    "name": "White walk-in shelving",
+    "group": "Closets"
+  },
+  {
+    "id": 195,
+    "name": "White closet with drawers and rails",
+    "group": "Closets"
+  },
+  {
+    "id": 196,
+    "name": "Paired reach-in closets with upper lights",
+    "group": "Closets"
+  },
+  {
+    "id": 197,
+    "name": "Office cabinets beside a window",
+    "group": "Offices"
+  },
+  {
+    "id": 198,
+    "name": "Desk and shelves framing a window",
+    "group": "Offices"
+  },
+  {
+    "id": 199,
+    "name": "Closet with tall open shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 200,
+    "name": "White hanging and shelf units",
+    "group": "Closets"
+  },
+  {
+    "id": 201,
+    "name": "Garage worktop with wall track",
+    "group": "Garages"
+  },
+  {
+    "id": 202,
+    "name": "Full-height garage cabinet bank",
+    "group": "Garages"
+  },
+  {
+    "id": 203,
+    "name": "Open garage storage wall",
+    "group": "Garages"
+  },
+  {
+    "id": 204,
+    "name": "Reach-in organizer with central drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 205,
+    "name": "Reach-in with shelving tower",
+    "group": "Closets"
+  },
+  {
+    "id": 206,
+    "name": "Dark drawers beneath a window",
+    "group": "Closets"
+  },
+  {
+    "id": 207,
+    "name": "Dark wardrobe with rails",
+    "group": "Closets"
+  },
+  {
+    "id": 208,
+    "name": "Tiered dark shelves in a walk-in",
+    "group": "Closets"
+  },
+  {
+    "id": 209,
+    "name": "Corner wardrobe in dark wood",
+    "group": "Closets"
+  },
+  {
+    "id": 210,
+    "name": "White entry bench and hooks",
+    "group": "Mudrooms"
+  },
+  {
+    "id": 211,
+    "name": "Maple-toned reach-in with drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 212,
+    "name": "Narrow white walk-in with open shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 213,
+    "name": "Curved corner shelving",
+    "group": "Closets"
+  },
+  {
+    "id": 214,
+    "name": "Two-tone closet with center shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 215,
+    "name": "Reach-in storage and central drawers",
+    "group": "Closets"
+  },
+  {
+    "id": 216,
+    "name": "Angled corner shelves",
+    "group": "Closets"
+  },
+  {
+    "id": 217,
+    "name": "Walk-in with shallow shelves",
+    "group": "Closets"
+  }
+]
