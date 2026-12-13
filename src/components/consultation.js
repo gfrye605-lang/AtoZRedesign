@@ -1,3 +1,4 @@
+const localDemo = location.protocol === 'http:' && location.hostname === '127.0.0.1'
 const form = document.querySelector('#consult')
 const submit = form.querySelector('button')
 const message = form.querySelector('[role=status]')
@@ -13,6 +14,7 @@ async function proof(token) {
   throw new Error()
 }
 async function post(route, data) {
+  if (!localDemo || !['challenge', 'consultation'].includes(route)) throw new Error()
   const response = await fetch('/api/' + route, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -24,7 +26,8 @@ async function post(route, data) {
   if (!response.ok) throw new Error(String(response.status))
   return response.json()
 }
-submit.disabled = false
+submit.disabled = !localDemo
+if (!localDemo) message.textContent = 'Sample requests are available only in local review.'
 form.onsubmit = async (event) => {
   event.preventDefault()
   if (submit.disabled || !form.reportValidity()) return

@@ -1,3 +1,4 @@
+import { simulationAllowed } from './policy.ts'
 import { createHash, randomBytes } from 'node:crypto'
 import type { IncomingMessage, ServerResponse } from 'node:http'
 import { z } from 'zod'
@@ -50,7 +51,7 @@ export function createIntake(accept: () => boolean = () => true, now: () => numb
   timer.unref()
   async function handle(req: IncomingMessage, res: ServerResponse) {
     const origin = 'http://127.0.0.1:' + req.socket.localPort
-    if (process.env.NODE_ENV === 'production') return respond(res, 403)
+    if (!simulationAllowed(process.env, req.socket.remoteAddress)) return respond(res, 403)
     if (req.method !== 'POST') return respond(res, 405)
     if (
       req.headers.origin !== origin ||
