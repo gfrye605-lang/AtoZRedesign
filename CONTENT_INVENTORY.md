@@ -4,18 +4,18 @@ The supplied ww hostname failed. The canonical [Wix site](https://www.atozcloset
 
 [Extract](content/original.json) contains page text in DOM order, metadata, public links, image references and the paginated items. Asset numbers index the top-level URL array. The snapshot includes repeated chrome, raw filenames and hidden status copy. It is reference data, never interpreted as HTML. The 319 unique first-party image references include the original logo, diagrams, backgrounds and repeated views. Stock icons, Wix widgets and social metadata are inventoried by URL where available. Review rights and currency with the owner before release.
 
-| Original route | Reconstruction scope |
-| --- | --- |
-| / | Custom design, consultation and installation, spaces, benefits, regional service and contacts |
-| /process | Contact, measurement, 2D/3D plans, proposal, revisions, installation and walkthrough |
-| /gallery | 100 distinct images across 12 pages including work in progress |
-| /catalog | Four collections |
-| /color | 21 standard, 10 Viva and 9 StyleLite finishes, matched by position |
-| /accessories | 79 unique images across closet, utility and garage sections |
-| /hardware | 44 handles, 23 knob/pull entries and 5 rods |
-| /blank | 17 drawer and door entries including a shared image, moved to /drawer-door-styles |
-| /about-us | Juan and Ranay Toledo, background, commitments and family |
-| /free-consultation | See [form review](docs/original-form.md) before any integration |
+| Original route     | Reconstruction scope                                                                          |
+| ------------------ | --------------------------------------------------------------------------------------------- |
+| /                  | Custom design, consultation and installation, spaces, benefits, regional service and contacts |
+| /process           | Contact, measurement, 2D/3D plans, proposal, revisions, installation and walkthrough          |
+| /gallery           | 100 distinct images across 12 pages including work in progress                                |
+| /catalog           | Four collections                                                                              |
+| /color             | 21 standard, 10 Viva and 9 StyleLite finishes, matched by position                            |
+| /accessories       | 79 unique images across closet, utility and garage sections                                   |
+| /hardware          | 44 handles, 23 knob/pull entries and 5 rods                                                   |
+| /blank             | 17 drawer and door entries including a shared image, moved to /drawer-door-styles             |
+| /about-us          | Juan and Ranay Toledo, background, commitments and family                                     |
+| /free-consultation | See [form review](docs/original-form.md) before any integration                               |
 
 ## Findings and decisions
 

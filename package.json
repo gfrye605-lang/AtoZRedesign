@@ -1,0 +1,38 @@
+{
+  "name": "atoz-closets",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14"
+  },
+  "scripts": {
+    "build": "node src/build.ts",
+    "start": "node src/api/server.ts",
+    "dev": "npm run build && npm start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/*/*.test.ts",
+    "links": "node scripts/validate/links.ts",
+    "e2e": "playwright test",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm run build && npm test && npm run links"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "linkedom": "^0.18.15",
+    "prettier": "^3.10.2",
+    "typescript": "5.9",
+    "typescript-eslint": "^8.75.0"
+  }
+}
