@@ -1027,3 +1027,66 @@ body:has(dialog[open]) {
     padding-bottom: 14px;
   }
 }
+.consult {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+  align-items: start;
+}
+.consult h1 {
+  margin-bottom: 20px;
+}
+.contact {
+  margin: 28px 0;
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+}
+.panel {
+  background: var(--sand);
+  padding: clamp(22px, 3.3vw, 54px);
+  border-radius: var(--radius);
+}
+.panel h2 {
+  font-size: clamp(32px, 3vw, 48px);
+  margin-bottom: 12px;
+}
+.panel p,
+.panel .text-link {
+  font-size: 15px;
+}
+form {
+  display: grid;
+  gap: 14px;
+  margin: 22px 0 4px;
+}
+form label {
+  font-size: 14px;
+  font-weight: 600;
+  display: grid;
+  gap: 5px;
+}
+form input,
+select {
+  font-size: 16px;
+  font-weight: 400;
+  padding: 12px;
+  border: 1px solid #82776f;
+  border-radius: var(--radius);
+  background: white;
+  width: 100%;
+  min-width: 0;
+}
+form input {
+  background: var(--paper);
+  color: var(--muted);
+}
+form [role='status'] {
+  font-weight: 550;
+}
+@media (max-width: 900px) {
+  .consult {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

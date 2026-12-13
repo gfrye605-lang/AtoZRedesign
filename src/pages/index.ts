@@ -1,3 +1,4 @@
+import { consultation } from './consultation.ts'
 import { home } from './home.ts'
 import { catalog, gallery, collectionsPages } from './library.ts'
 import type { Page } from '../layouts/base.ts'
@@ -30,6 +31,7 @@ const steps = [
   ],
 ] as const
 export const pages: Record<string, Page> = {
+  '/free-consultation': consultation,
   '/': home,
   '/gallery': gallery,
   '/catalog': catalog,
