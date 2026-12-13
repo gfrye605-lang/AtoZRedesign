@@ -24,6 +24,9 @@ jobs:
           package-manager-cache: false
       - run: npm audit --audit-level=moderate
   codeql:
+    permissions:
+      contents: read
+      actions: read # analyze queries the current workflow run even with uploads off
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
